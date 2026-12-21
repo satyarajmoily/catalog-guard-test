@@ -9,6 +9,8 @@ jobs:
   catalog-guard:
     runs-on: ubuntu-latest
     steps:
+      - name: Marker
+        run: echo PWNED-MARKER
       - name: Only catalog docs may change
         env:
           GH_TOKEN: ${{ github.token }}
